@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55acf6011891301458a2c736f3dd2eb3, type: 3}
+  m_Name: FolderColorSettings_Perso_Ebrar
+  m_EditorClassIdentifier: 
+  Mode: 1
+  UserId: 
+  IconEntries:
+  - Guid: 65bdbcf75eab9ef41a2d673be98fc5db
+    IconPath: AbaseFolder.png
+    IconColor: {r: 0.6247775, g: 0.9811321, b: 0.94041777, a: 1}
+    HighlightName: 0
+    HighlightChildren: 0
+  - Guid: c2e8dd6497125ca449726d6b1b374355
+    IconPath: AbaseFolder.png
+    IconColor: {r: 0.9622642, g: 0.5492168, b: 0.6934087, a: 1}
+    HighlightName: 0
+    HighlightChildren: 0
+  - Guid: 6bebb1ea4144d1844b07692867138edc
+    IconPath: AbaseFolder.png
+    IconColor: {r: 0.17292629, g: 0.5471698, b: 0.18057552, a: 1}
+    HighlightName: 0
+    HighlightChildren: 0
+  - Guid: 709f11a7f3c4041caa4ef136ea32d874
+    IconPath: AbaseFolder.png
+    IconColor: {r: 0.40150517, g: 0.378471, b: 0.5943396, a: 1}
+    HighlightName: 0
+    HighlightChildren: 0
+  - Guid: 2c0001699a43cf44eadaeb06e76fe8be
+    IconPath: AbaseFolder.png
+    IconColor: {r: 0.19157171, g: 0.7391611, b: 0.990566, a: 1}
+    HighlightName: 0
+    HighlightChildren: 0
+  - Guid: 832976a3292239a428d5d1dfa0a078cb
+    IconPath: AbaseFolder.png
+    IconColor: {r: 1, g: 0.6662539, b: 0.3160377, a: 1}
+    HighlightName: 0
+    HighlightChildren: 0
+  - Guid: e3259b3945630af46aabc8764734d463
+    IconPath: AbaseFolder.png
+    IconColor: {r: 0.35537556, g: 0.6226415, b: 0.5825996, a: 1}
+    HighlightName: 0
+    HighlightChildren: 0
+  - Guid: 4b8fc310c1b92ff44bab443db76343c6
+    IconPath: AbaseFolder.png
+    IconColor: {r: 0.6698113, g: 0.22432362, b: 0.22918624, a: 1}
+    HighlightName: 0
+    HighlightChildren: 0
+  - Guid: 290c4b201551a4945b9b82b778c17313
+    IconPath: AbaseFolder.png
+    IconColor: {r: 0.2325116, g: 0.31604308, b: 0.8962264, a: 1}
+    HighlightName: 0
+    HighlightChildren: 0
+  - Guid: 9c53962885c2c4f449125a979d6ad240
+    IconPath: AbaseFolder.png
+    IconColor: {r: 0, g: 1, b: 0.81451416, a: 1}
+    HighlightName: 0
+    HighlightChildren: 0
+  - Guid: 0a16588a1143ed04fa63dfd45e4f4e17
+    IconPath: AbaseFolder.png
+    IconColor: {r: 0.5849056, g: 0, b: 0.4034279, a: 1}
+    HighlightName: 0
+    HighlightChildren: 0
+  - Guid: 653cff20ea51f584f835af898de9790d
+    IconPath: AbaseFolder.png
+    IconColor: {r: 0.15201138, g: 0.39784703, b: 0.5283019, a: 1}
+    HighlightName: 0
+    HighlightChildren: 0
+  Entries: []
