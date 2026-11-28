@@ -75,4 +75,19 @@ MonoBehaviour:
     IconColor: {r: 0.15201138, g: 0.39784703, b: 0.5283019, a: 1}
     HighlightName: 0
     HighlightChildren: 0
+  - Guid: 643f4c2788625164b86928e6c2f6b6b4
+    IconPath: AbaseFolder.png
+    IconColor: {r: 1, g: 0.8632076, b: 0.9292389, a: 1}
+    HighlightName: 0
+    HighlightChildren: 0
+  - Guid: d96bf5d8d0f280f46ab50c19b6c7b71b
+    IconPath: FavoryFolder.png
+    IconColor: {r: 1, g: 1, b: 1, a: 1}
+    HighlightName: 0
+    HighlightChildren: 0
+  - Guid: d341251df4091bf45908b6df1b1bdf35
+    IconPath: ShaderFolder.png
+    IconColor: {r: 1, g: 1, b: 1, a: 1}
+    HighlightName: 0
+    HighlightChildren: 0
   Entries: []
