@@ -100,4 +100,14 @@ MonoBehaviour:
     IconColor: {r: 0.5188679, g: 0.74509805, b: 0.49423084, a: 1}
     HighlightName: 0
     HighlightChildren: 0
+  - Guid: 44e592839a0ec5348b5cbb1f681d15ff
+    IconPath: DataGridFolder.png
+    IconColor: {r: 1, g: 0, b: 0, a: 1}
+    HighlightName: 0
+    HighlightChildren: 0
+  - Guid: cfe9df6bdeb53c444a433a0634727b1d
+    IconPath: AbaseFolder.png
+    IconColor: {r: 1, g: 0.8691972, b: 0, a: 1}
+    HighlightName: 0
+    HighlightChildren: 0
   Entries: []
