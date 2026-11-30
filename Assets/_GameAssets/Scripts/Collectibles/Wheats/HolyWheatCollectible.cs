@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class HolyWheatCollectible : MonoBehaviour
+public class HolyWheatCollectible : MonoBehaviour, iCollectible
 {
      [SerializeField] private PlayerController _playerController;
    [SerializeField] private  float _forceIncrease;

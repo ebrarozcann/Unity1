@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class RottenWheatCollectible : MonoBehaviour
+public class RottenWheatCollectible : MonoBehaviour, iCollectible
 {
     [SerializeField] private PlayerController _playerController;
    [SerializeField] private  float _movementDecreaseSpeed;
