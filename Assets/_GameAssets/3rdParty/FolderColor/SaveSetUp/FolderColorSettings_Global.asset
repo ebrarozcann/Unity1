@@ -40,4 +40,9 @@ MonoBehaviour:
     IconColor: {r: 0.56953806, g: 0.41131186, b: 0.745283, a: 1}
     HighlightName: 0
     HighlightChildren: 0
+  - Guid: 01d634b3af1c5d04d93006b986dfeaa2
+    IconPath: AbaseFolder.png
+    IconColor: {r: 0.254717, g: 0.073291205, b: 0.18851946, a: 1}
+    HighlightName: 0
+    HighlightChildren: 0
   Entries: []
