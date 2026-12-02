@@ -5,6 +5,7 @@ using UnityEngine;
 public class PlayerController : MonoBehaviour{
 
 public event Action OnPlayerJumped;
+public event Action<PlayerState> OnPlayerStateChanged;
 
 [Header("References")]
 [SerializeField] private Transform _orientationTransform;
@@ -110,6 +111,7 @@ private void Update()
       if(newState != currentState)
       {
          _stateController.ChangeState(newState);
+         OnPlayerStateChanged?.Invoke(newState);
       }
 
    }
