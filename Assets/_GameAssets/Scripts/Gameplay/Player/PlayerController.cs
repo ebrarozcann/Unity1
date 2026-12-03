@@ -58,6 +58,10 @@ private void Awake()
 
 private void Update()
    {
+      if(GameManager.Instance.GetCurrentGameState() != GameState.Play && GameManager.Instance.GetCurrentGameState() != GameState.Resume)
+        {
+            return;
+        }
       SetInputs();
       SetStates();
       SetPlayerDrag();
@@ -66,6 +70,10 @@ private void Update()
 
     private void FixedUpdate()
     {
+      if(GameManager.Instance.GetCurrentGameState() != GameState.Play && GameManager.Instance.GetCurrentGameState() != GameState.Resume)
+        {
+            return;
+        }
         SetPlayerMovement();
     }
     private void SetInputs()
