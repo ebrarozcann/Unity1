@@ -8,6 +8,7 @@ public class GameManager : MonoBehaviour
     public event Action<GameState> OnGameStateChanged;
     [Header("References")]
     [SerializeField] private EggCounterUI _eggCounterUI;
+    [SerializeField] private WinLoseUI _winLoseUI;
     [Header("Settings")]
 
     private GameState _currentGameState;
@@ -35,12 +36,13 @@ public class GameManager : MonoBehaviour
 
        if (_currentEggCount == _maxEggCount)
        {
-        Debug.Log("You win!");
+        
         _eggCounterUI.SetEggCompleted();
            //win 
            ChangeGameState(GameState.GameOver);
+             _winLoseUI.OnGameWin();
        }
-       Debug.Log("Egg Count: " + _currentEggCount);
+       
    }
    public GameState GetCurrentGameState()
    {
