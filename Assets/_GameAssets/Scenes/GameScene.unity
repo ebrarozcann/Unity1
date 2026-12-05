@@ -3644,6 +3644,7 @@ Transform:
   m_Children:
   - {fileID: 1948585546}
   - {fileID: 1945904715}
+  - {fileID: 1088971457}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &597679699
@@ -4692,7 +4693,7 @@ GameObject:
   - component: {fileID: 920514455}
   - component: {fileID: 920514451}
   - component: {fileID: 920514450}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Player
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4832,6 +4833,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 97b00f76064d2e44c89672d51202dccb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _playerVisualTransform: {fileID: 8905405473251518467}
 --- !u!1 &929268561
 GameObject:
   m_ObjectHideFlags: 0
@@ -5567,6 +5569,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4cde5357d1ee27e44b1331cfb2d86c45, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _playerHealthUI: {fileID: 606336796}
   _maxHealth: 3
 --- !u!4 &1088971457
 Transform:
@@ -5581,7 +5584,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 597109162}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1089919164
 GameObject:
@@ -9051,7 +9054,9 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2100000, guid: 82832144908631a429f051feddec399b, type: 2}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 6853635979456506714, guid: 69ef6ec9a0720ab4181a382ad028a657, type: 3}
+    - {fileID: 7301157328473938094, guid: 69ef6ec9a0720ab4181a382ad028a657, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 69ef6ec9a0720ab4181a382ad028a657, type: 3}
@@ -9725,6 +9730,7 @@ MonoBehaviour:
   _eggCounterUI: {fileID: 994131399}
   _winLoseUI: {fileID: 2029523169}
   _maxEggCount: 5
+  _delay: 0.5
 --- !u!1 &1946682072
 GameObject:
   m_ObjectHideFlags: 0
@@ -11541,7 +11547,6 @@ SceneRoots:
   - {fileID: 600528678}
   - {fileID: 1733856636}
   - {fileID: 929268562}
-  - {fileID: 1088971457}
   - {fileID: 597109162}
   - {fileID: 358232485}
   - {fileID: 920514449}
