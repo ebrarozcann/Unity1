@@ -1407,6 +1407,7 @@ GameObject:
   - component: {fileID: 274256606}
   - component: {fileID: 274256609}
   - component: {fileID: 274256608}
+  - component: {fileID: 274256610}
   - component: {fileID: 274256605}
   - component: {fileID: 274256604}
   - component: {fileID: 274256607}
@@ -1459,7 +1460,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -1473,14 +1474,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 274256603}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -6.2671595, y: -6.390569, z: 34.97262}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 6498757102328526421}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!195 &274256607
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -1535,8 +1536,21 @@ MonoBehaviour:
   _patrolRadius: 28
   _waitTime: 6.75
   _maxDestinationAttempts: 50
-  _chaseDistanceThreshold: 2.25
-  _chaseDistance: 2.75
+  _chaseDistanceThreshold: 1.5
+  _chaseDistance: 2
+--- !u!114 &274256610
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 274256603}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a3cd43d8e9f63f49ba85f1581bbe361, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _catAnimator: {fileID: 6498757102328526422}
 --- !u!1 &284126495
 GameObject:
   m_ObjectHideFlags: 0
@@ -9872,8 +9886,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ff6f14b3966a8d247819f6fd8a432d63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  _catController: {fileID: 274256609}
   _eggCounterUI: {fileID: 994131399}
   _winLoseUI: {fileID: 2029523169}
+  _playerHealthUI: {fileID: 606336796}
   _maxEggCount: 5
   _delay: 0.5
 --- !u!1 &1946682072
@@ -12504,6 +12520,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6498757102328526421}
+  - component: {fileID: 6498757102328526422}
   m_Layer: 0
   m_Name: CatVisual
   m_TagString: Untagged
@@ -12706,7 +12723,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5871543324823186671}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -12714,7 +12731,29 @@ Transform:
   - {fileID: 3811828512732848888}
   - {fileID: 5202664819860230974}
   m_Father: {fileID: 274256606}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+--- !u!95 &6498757102328526422
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5871543324823186671}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: c23472b818daf31409ebbd817a09e04e, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!4 &6521085285955034257
 Transform:
   m_ObjectHideFlags: 0
